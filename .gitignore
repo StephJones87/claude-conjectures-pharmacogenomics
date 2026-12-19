@@ -21,3 +21,6 @@ __pycache__/
 # Build artifacts
 dist/
 build/
+
+# External scientific source data
+data/raw/*.json

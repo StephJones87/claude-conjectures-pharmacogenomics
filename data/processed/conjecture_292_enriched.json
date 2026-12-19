@@ -1,0 +1,43 @@
+{
+  "conjecture_id": "292",
+  "source": "Ensembl",
+  "retrieved_at": "2026-12-19T06:32:43.346697+00:00",
+  "genes": [
+    {
+      "description": "FAD dependent oxidoreductase domain containing 2 [Source:HGNC Symbol;Acc:HGNC:26264]",
+      "species": "homo_sapiens",
+      "start": 36487190,
+      "source": "ensembl_havana",
+      "assembly_name": "GRCh38",
+      "strand": -1,
+      "id": "ENSG00000100350",
+      "seq_region_name": "22",
+      "logic_name": "ensembl_havana_gene_homo_sapiens",
+      "end": 36507221,
+      "display_name": "FOXRED2",
+      "version": 18,
+      "biotype": "protein_coding",
+      "object_type": "Gene",
+      "canonical_transcript": "ENST00000397224.9",
+      "db_type": "core"
+    },
+    {
+      "display_name": "TXNDC16",
+      "species": "homo_sapiens",
+      "start": 52429472,
+      "description": "thioredoxin domain containing 16 [Source:HGNC Symbol;Acc:HGNC:19965]",
+      "logic_name": "ensembl_havana_gene_homo_sapiens",
+      "source": "ensembl_havana",
+      "seq_region_name": "14",
+      "assembly_name": "GRCh38",
+      "end": 52553563,
+      "version": 12,
+      "strand": -1,
+      "db_type": "core",
+      "biotype": "protein_coding",
+      "id": "ENSG00000087301",
+      "canonical_transcript": "ENST00000281741.9",
+      "object_type": "Gene"
+    }
+  ]
+}

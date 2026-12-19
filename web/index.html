@@ -36,5 +36,6 @@ function renderDetail(r){if(!r){el('detail').innerHTML='<p class="empty">No entr
 function render(){const q=el('query').value.trim().toLowerCase();const visible=records.filter(r=>(filter==='All'||r.tags.includes(filter))&&[r.id,r.name,r.gene,r.summary,r.relevance,r.tags.join(' ')].join(' ').toLowerCase().includes(q));if(!visible.some(r=>r.id===selected))selected=visible[0]?.id;el('resultCount').textContent=visible.length+' of '+records.length+' entries';el('entries').innerHTML=visible.length?visible.map(r=>'<button class="entry '+(r.id===selected?'selected':'')+'" data-id="'+r.id+'" aria-pressed="'+(r.id===selected)+'"><small>Conjecture '+r.id+'</small><strong>'+escapeHtml(r.name)+'</strong><span>'+escapeHtml(r.gene)+'</span></button>').join(''):'<div class="empty">No matching entries.</div>';el('entries').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.id;render()}));renderDetail(visible.find(r=>r.id===selected))}
 el('query').addEventListener('input',render);document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('.filter').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render()}));render();
 </script>
+<script src="enrichment.js"></script>
 </body>
 </html>

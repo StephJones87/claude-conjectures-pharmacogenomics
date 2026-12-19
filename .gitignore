@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Secrets and API keys
+.env
+
+# Testing
+.pytest_cache/
+
+# Local databases
+*.duckdb
+*.duckdb.wal
+
+# macOS
+.DS_Store
+
+# Build artifacts
+dist/
+build/
